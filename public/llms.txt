@@ -35,6 +35,14 @@ PT Mesindo Teknisia is Indonesia's leading heavy electrical and mechanical engin
    URL: https://mesindoteknisia.com/layanan/coil-manufacturing/
 9. **Electric Motor Spare Parts**: Stockist and distributor of original mechanical components (SKF/NSK bearings, NBR/Viton oil seals, V-rings, cooling fans) and rewinding materials (Class H copper winding wire, Nomex 410 slot insulation, fiberglass sleeving, stator slot wedges, 6-stud ceramic terminal blocks).
    URL: https://mesindoteknisia.com/sparepart/
+10. **Marine Generator Overhaul & Rewinding**: On-board and workshop overhaul, stator/rotor rewinding, marine-grade Class H VPI tropicalization, AVR/exciter repair, and dynamic balancing for vessel auxiliary, shaft, and emergency generators.
+    URL: https://mesindoteknisia.com/layanan/overhaul-generator-kapal/
+11. **Marine Main & Auxiliary Engine Overhaul**: Top overhaul and major overhaul for ship main engines and auxiliary diesel generators, including cylinder head reconditioning, crankshaft grinding, line boring, fuel injection calibration, and sea trial support.
+    URL: https://mesindoteknisia.com/layanan/overhaul-mesin-kapal-marine-engine/
+12. **Marine Electric Motor & Bow Thruster Repair**: Rewinding and overhaul for bow thruster motors, cargo pump motors, deck cranes, anchor windlass, mooring winches, and engine room auxiliary motors with marine-grade VPI insulation.
+    URL: https://mesindoteknisia.com/layanan/repair-motor-listrik-kapal-bow-thruster/
+13. **Marine Pump, Turbocharger & Propeller Shaft Overhaul**: Overhaul and hydrostatic testing for ballast/cargo/cooling pumps, high-speed dynamic balancing for marine turbochargers (ISO 1940 G1.0/G2.5), and 15m lathe machining/straightening for propeller shafts and rudder stocks.
+    URL: https://mesindoteknisia.com/layanan/overhaul-pompa-kapal-turbocharger-propeller-shaft/
 
 ## International Market & Maritime Fleet Support
 PT Mesindo Teknisia routinely supports multinational EPC contractors, global vessel operators, container ships, oil tankers, and offshore rigs docking at Indonesian strategic ports:
