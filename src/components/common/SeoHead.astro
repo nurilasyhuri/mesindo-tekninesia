@@ -1,5 +1,6 @@
 ---
 import { COMPANY_INFO } from '../../data/companyInfo';
+import { formatTitle, formatDescription } from '../../utils/seo';
 
 export interface Props {
   title: string;
@@ -33,9 +34,8 @@ const canonicalUrl = canonical || `${siteUrl}${pathname}`;
 // Absolute image URL for social previews
 const resolvedImage = image.startsWith('http') ? image : `${siteUrl}${image.startsWith('/') ? image : `/${image}`}`;
 
-const fullTitle = title.includes(COMPANY_INFO.name) 
-  ? title 
-  : `${title} - ${COMPANY_INFO.name}`;
+const fullTitle = formatTitle(title);
+const finalDescription = formatDescription(description);
 
 const isHomePage = pathname === '/' || pathname === '';
 
@@ -246,7 +246,7 @@ const structuredDataGraph = {
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>{fullTitle}</title>
-<meta name="description" content={description} />
+<meta name="description" content={finalDescription} />
 <link rel="canonical" href={canonicalUrl} />
 
 <!-- Robots Indexing & AI Preview Directives -->
@@ -275,7 +275,7 @@ const structuredDataGraph = {
 <meta property="og:type" content={type} />
 <meta property="og:url" content={canonicalUrl} />
 <meta property="og:title" content={fullTitle} />
-<meta property="og:description" content={description} />
+<meta property="og:description" content={finalDescription} />
 <meta property="og:image" content={resolvedImage} />
 <meta property="og:image:alt" content={title} />
 <meta property="og:site_name" content={COMPANY_INFO.name} />
@@ -286,7 +286,7 @@ const structuredDataGraph = {
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:url" content={canonicalUrl} />
 <meta name="twitter:title" content={fullTitle} />
-<meta name="twitter:description" content={description} />
+<meta name="twitter:description" content={finalDescription} />
 <meta name="twitter:image" content={resolvedImage} />
 <meta name="twitter:image:alt" content={title} />
 
