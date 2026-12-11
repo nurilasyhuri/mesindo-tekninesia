@@ -1,42 +1,42 @@
 # robots.txt for PT Mesindo Teknisia (https://mesindoteknisia.com)
 
-# Default rules
 User-agent: *
 Allow: /
 Disallow: /api/
 
-# Search Engine Web Crawlers (Global & Indonesian Market)
+# Search Engine Crawlers
 User-agent: Googlebot
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
-User-agent: YandexBot
-Allow: /
-
 User-agent: Applebot
 Allow: /
 
-# AI Search & Retrieval Bots (GEO / Answer Engine Optimization)
-User-agent: GPTBot
+# AI Search & Retrieval Crawlers
+User-agent: Google-Extended
 Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: ChatGPT-User
+User-agent: GPTBot
 Allow: /
 
-User-agent: PerplexityBot
+User-agent: ChatGPT-User
 Allow: /
 
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: Claude-SearchBot
 Allow: /
 
-# Sitemaps
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
 Sitemap: https://mesindoteknisia.com/sitemap-index.xml
-Sitemap: https://mesindoteknisia.com/sitemap-0.xml
