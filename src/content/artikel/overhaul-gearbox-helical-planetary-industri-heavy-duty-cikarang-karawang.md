@@ -85,7 +85,7 @@ Hindari kerugian berulang akibat *downtime* mesin produksi di kawasan **Cikarang
 
 - **Katalog Layanan Engineering**: [Lihat Seluruh Layanan Mesin](/layanan/)
 - **Fasilitas Mesin & Alat Uji**: [Spesifikasi Workshop & Diagnostic](/fasilitas/)
-- **Konsultasi WhatsApp**: [Hubungi Chief Engineer (0857-4188-3391)](https://wa.me/6285741883391?text=Halo%20Mesindo%20Tekninesia%2C%20saya%20ingin%20konsultasi%20kebutuhan%20Jasa%20Service%20%26%20Overhaul%20Gearbox%20Industri%20(Helical%2C%20Bevel%20%26%20Planetary)%20untuk%20unit%20di%20Cikarang%20%26%20Karawang)
+- **Konsultasi WhatsApp**: [Hubungi Chief Engineer (0851-8300-2070)](https://wa.me/6285183002070?text=Halo%20Mesindo%20Tekninesia%2C%20saya%20ingin%20konsultasi%20kebutuhan%20Jasa%20Service%20%26%20Overhaul%20Gearbox%20Industri%20(Helical%2C%20Bevel%20%26%20Planetary)%20untuk%20unit%20di%20Cikarang%20%26%20Karawang)
 
 ```json
 {

@@ -84,7 +84,7 @@ Tingkatkan throughput produksi dan standarisasi higienis pabrik Anda bersama tim
 
 - **Katalog Layanan Machining**: [Layanan Rekayasa & Fabrikasi Mesindo Teknisia](/layanan/)
 - **Fasilitas Workshop**: [Mesin Bubut CNC & Milling Presisi](/fasilitas/)
-- **Konsultasi WhatsApp**: [Hubungi Tim Engineer Mesindo Teknisia (0857-4188-3391)](https://wa.me/6285741883391?text=Halo%20Mesindo%20Teknisia,%20saya%20ingin%20konsultasi%20fabrikasi%20screw%20conveyor)
+- **Konsultasi WhatsApp**: [Hubungi Tim Engineer Mesindo Teknisia (0851-8300-2070)](https://wa.me/6285183002070?text=Halo%20Mesindo%20Teknisia,%20saya%20ingin%20konsultasi%20fabrikasi%20screw%20conveyor)
 
 ```json
 {

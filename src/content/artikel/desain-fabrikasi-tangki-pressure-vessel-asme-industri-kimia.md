@@ -78,7 +78,7 @@ Dapatkan tangki industri berstandar keselamatan tinggi dengan kalkulasi teknis s
 
 - **Layanan Lengkap**: [Fasilitas & Layanan Fabrikasi Mesindo Teknisia](/layanan/)
 - **Proyek Terkait**: [Fabrikasi Tangki Mixing Stainless SUS316L](/artikel/fabrikasi-tangki-mixing-stainless-steel-sus316-industri-farmasi/)
-- **Kontak Engineer via WhatsApp**: [Hubungi 0857-4188-3391](https://wa.me/6285741883391?text=Halo%20Mesindo%20Teknisia,%20saya%20butuh%20fabrikasi%20pressure%20vessel)
+- **Kontak Engineer via WhatsApp**: [Hubungi 0851-8300-2070](https://wa.me/6285183002070?text=Halo%20Mesindo%20Teknisia,%20saya%20butuh%20fabrikasi%20pressure%20vessel)
 
 ```json
 {

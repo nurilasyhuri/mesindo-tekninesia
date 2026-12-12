@@ -458,7 +458,7 @@ Hindari kerugian berulang akibat *downtime* mesin produksi di kawasan **${hub.na
 
 - **Katalog Layanan Engineering**: [Lihat Seluruh Layanan Mesin](/layanan/)
 - **Fasilitas Mesin & Alat Uji**: [Spesifikasi Workshop & Diagnostic](/fasilitas/)
-- **Konsultasi WhatsApp**: [Hubungi Chief Engineer (0857-4188-3391)](https://wa.me/6285741883391?text=${encodeURIComponent(`Halo Mesindo Tekninesia, saya ingin konsultasi kebutuhan ${archetype.serviceTitle} untuk unit di ${hub.name}`)})
+- **Konsultasi WhatsApp**: [Hubungi Chief Engineer (0851-8300-2070)](https://wa.me/6285183002070?text=${encodeURIComponent(`Halo Mesindo Tekninesia, saya ingin konsultasi kebutuhan ${archetype.serviceTitle} untuk unit di ${hub.name}`)})
 
 \`\`\`json
 {
