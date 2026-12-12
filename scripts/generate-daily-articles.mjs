@@ -2,6 +2,144 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// --- Buying Keyword Enrichment (auto-injected) ---
+const __BUYING_KW_MARKER = '<!-- buying-kw-v1 -->';
+const __BUYING_KW_RULES = [
+  {
+    "pattern": "bubut|cnc|machining|shaft|poros|in-situ|fabrikasi",
+    "tags": [
+      "jasa bubut cnc presisi",
+      "jasa machining industri",
+      "bengkel bubut shaft poros",
+      "harga jasa bubut cnc"
+    ],
+    "h2": "Jasa Bubut CNC, Machining Presisi & Fabrikasi Komponen Industri",
+    "intro": "Membutuhkan **jasa bubut CNC presisi**, **jasa machining poros/shaft panjang**, atau **jasa in-situ machining** di lokasi pabrik? **Mesindo Tekninesia** menyediakan layanan rekayasa komponen industri dengan toleransi ketat, material bersertifikat, dan inspeksi dimensi akurat.",
+    "bullets": [
+      "**Jasa Bubut CNC, Milling & Boring Presisi**: Pembuatan maupun rekondisi shaft, bushing, flange, roller, dan housing bearing.",
+      "**Jasa In-Situ Machining & Line Boring On-Site**: Perbaikan langsung di lokasi tanpa perlu membongkar rangka mesin besar.",
+      "**Estimasi Biaya & Lead Time Cepat**: Cocok untuk kebutuhan emergency breakdown maupun produksi spare part custom."
+    ],
+    "faqQ1": "Bagaimana cara order jasa bubut CNC atau pembuatan komponen custom di Mesindo Tekninesia?",
+    "faqA1": "Anda cukup mengirimkan gambar teknik (CAD/PDF) atau sampel fisik komponen yang rusak agar tim engineer kami dapat menghitung spesifikasi material, toleransi, dan penawaran harga.",
+    "faqQ2": "Apakah Mesindo Tekninesia melayani pengerjaan machining on-site di kawasan industri?",
+    "faqA2": "Ya, tim teknisi kami melayani layanan in-situ machining ke berbagai kawasan industri di Jabodetabek, Karawang, Cikarang, Jawa Tengah, Jawa Timur, hingga luar Jawa."
+  },
+  {
+    "pattern": "rewinding|motor|elektrik|electrical|dynamo|generator",
+    "tags": [
+      "jasa rewinding motor listrik",
+      "jasa gulung dinamo industri",
+      "harga rewinding motor 3 phase",
+      "bengkel servis motor industri"
+    ],
+    "h2": "Jasa Rewinding Motor Listrik Industri, Overhaul & Harga Perbaikan",
+    "intro": "Mencari **jasa rewinding motor listrik 3-phase**, **jasa gulung dinamo industri**, atau **jasa overhaul motor tegangan menengah**? **Mesindo Tekninesia** menggunakan kawat email kelas H, vakum varnish, serta uji megger dan running test sebelum unit diserahkan.",
+    "bullets": [
+      "**Jasa Rewinding Motor AC/DC & Slip Ring**: Material isolasi tahan panas tinggi untuk keandalan operasional nonstop.",
+      "**Penggantian Bearing, Balancing Rotor & Pengujian Lengkap**: Menekan getaran dan mencegah motor cepat panas kembali.",
+      "**Layanan Pick-up Unit & Garansi Pengerjaan**: Mendukung kebutuhan darurat pabrik agar downtime lini produksi tetap minimal."
+    ],
+    "faqQ1": "Berapa biaya jasa rewinding motor listrik industri?",
+    "faqA1": "Biaya rewinding ditentukan oleh daya kW/HP, jumlah pole/RPM, jenis kerusakan gulungan, serta kebutuhan penggantian bearing atau perbaikan rumah bearing. Kami memberikan penawaran setelah inspeksi teknis.",
+    "faqQ2": "Apakah setiap hasil rewinding motor listrik disertai pengujian dan garansi?",
+    "faqA2": "Ya, setiap motor melewati uji tahanan isolasi (megger), uji arus tanpa beban, pengecekan vibrasi, dan disertai garansi pengerjaan tertulis."
+  },
+  {
+    "pattern": "balancing|vibrasi|vibration|alignment",
+    "tags": [
+      "jasa dynamic balancing on site",
+      "jasa balancing impeller blower",
+      "jasa laser shaft alignment",
+      "harga jasa balancing industri"
+    ],
+    "h2": "Jasa Dynamic Balancing On-Site, Laser Alignment & Analisa Vibrasi",
+    "intro": "Butuh **jasa dynamic balancing on-site**, **jasa balancing blower/impeller**, atau **jasa laser shaft alignment**? **Mesindo Tekninesia** membantu menurunkan tingkat getaran mesin rotasi sesuai standar ISO agar umur bearing dan efisiensi mesin jauh lebih panjang.",
+    "bullets": [
+      "**Jasa Dynamic Balancing On-Site & Workshop**: Menangani fan, blower, impeller, rotor motor, roller, hingga turbin.",
+      "**Jasa Laser Shaft Alignment Presisi**: Meluruskan kopling motor-pompa dan gearbox untuk mencegah keausan dini.",
+      "**Laporan Spektrum Vibrasi Before-After**: Bukti terukur penurunan getaran sesuai standar kualitas industri."
+    ],
+    "faqQ1": "Berapa harga jasa dynamic balancing on-site untuk blower atau fan pabrik?",
+    "faqA1": "Biaya tergantung jumlah unit, berat/dimensi rotor, serta lokasi pabrik. Hubungi tim Mesindo Tekninesia untuk penjadwalan dan penawaran harga.",
+    "faqQ2": "Apakah jasa balancing bisa dilakukan saat jadwal shutdown singkat pabrik?",
+    "faqA2": "Bisa. Tim kami fleksibel menyesuaikan jadwal shutdown atau akhir pekan agar tidak mengganggu target produksi pabrik Anda."
+  },
+  {
+    "pattern": ".*",
+    "tags": [
+      "jasa overhaul gearbox industri",
+      "jasa perbaikan mesin pabrik",
+      "bengkel rekayasa mesin industri",
+      "harga overhaul mesin industri"
+    ],
+    "h2": "Jasa Overhaul Gearbox, Perbaikan Mesin Pabrik & Rekayasa Industri",
+    "intro": "Sedang mencari **jasa overhaul gearbox industri**, **jasa perbaikan pompa/conveyor**, atau **bengkel rekayasa teknik mesin pabrik**? **Mesindo Tekninesia** melayani bongkar pasang, rekondisi komponen aus, fabrikasi spare part, hingga uji beban penuh bergaransi.",
+    "bullets": [
+      "**Jasa Overhaul Gearbox, Pompa, Conveyor & Alat Berat**: Pemeriksaan roda gigi, seal, bearing, dan pelumasan menyeluruh.",
+      "**Rekondisi & Fabrikasi Spare Part Langka**: Solusi cepat untuk komponen mesin impor yang inden lama.",
+      "**Dukungan Engineer Berpengalaman & Garansi Resmi**: Laporan inspeksi lengkap untuk kebutuhan audit maintenance pabrik."
+    ],
+    "faqQ1": "Berapa estimasi biaya dan durasi jasa overhaul gearbox atau mesin industri?",
+    "faqA1": "Estimasi biaya dan waktu pengerjaan ditentukan setelah inspeksi tingkat keausan komponen internal. Kami menyusun laporan temuan dan penawaran harga sebelum eksekusi perbaikan.",
+    "faqQ2": "Apakah Mesindo Tekninesia melayani kontrak maintenance mesin industri?",
+    "faqA2": "Ya, kami melayani perbaikan insidental (breakdown) maupun kontrak perawatan preventif berkala untuk pabrik manufaktur, tambang, dan maritim."
+  }
+];
+
+function __enrichBuyingKeywordsMd(raw, slug) {
+  if (!raw || raw.includes(__BUYING_KW_MARKER)) return raw;
+  const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!fmMatch) return raw;
+  let fm = fmMatch[1];
+  const body = raw.slice(fmMatch[0].length);
+  const combined = `${slug} ${fm}`;
+  const rule = __BUYING_KW_RULES.find((r) => new RegExp(r.pattern, 'i').test(combined)) || __BUYING_KW_RULES[__BUYING_KW_RULES.length - 1];
+
+  const inlineMatch = fm.match(/^(tags:\s*)\[(.*?)\](\s*)$/m);
+  if (inlineMatch) {
+    const prefix = inlineMatch[1];
+    const inner = inlineMatch[2];
+    const quoteChar = inner.includes('"') ? '"' : "'";
+    const existing = [];
+    const itemRegex = /["']([^"']+)["']|([^,\s][^,]*)/g;
+    let m;
+    while ((m = itemRegex.exec(inner)) !== null) {
+      const val = (m[1] || m[2] || '').trim();
+      if (val) existing.push(val);
+    }
+    const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+    const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+    if (toAdd.length > 0) {
+      const merged = [...existing, ...toAdd].map((t) => `${quoteChar}${t.replace(new RegExp(quoteChar, 'g'), '')}${quoteChar}`);
+      fm = fm.replace(inlineMatch[0], `${prefix}[${merged.join(', ')}]${inlineMatch[3]}`);
+    }
+  } else {
+    const blockMatch = fm.match(/^tags:\s*\n((?:[ \t]*-[ \t]+.+\n?)+)/m);
+    if (blockMatch) {
+      const blockLines = blockMatch[1].split('\n').filter((l) => l.trim().startsWith('-'));
+      const existing = blockLines.map((l) => l.replace(/^[ \t]*-[ \t]+/, '').replace(/^["']|["']$/g, '').trim());
+      const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+      const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+      if (toAdd.length > 0) {
+        const firstLine = blockLines[0] || "  - 'x'";
+        const indentMatch = firstLine.match(/^([ \t]*-[ \t]+)/);
+        const indent = indentMatch ? indentMatch[1] : '  - ';
+        const trimmedVal = firstLine.replace(/^[ \t]*-[ \t]+/, '').trim();
+        const quote = trimmedVal.startsWith("'") ? "'" : trimmedVal.startsWith('"') ? '"' : '';
+        const extraLines = toAdd.map((t) => `${indent}${quote}${t}${quote}`).join('\n');
+        const originalBlock = blockMatch[0].replace(/\n$/, '');
+        const trailingNl = blockMatch[0].endsWith('\n') ? '\n' : '';
+        fm = fm.replace(blockMatch[0], `${originalBlock}\n${extraLines}${trailingNl}`);
+      }
+    }
+  }
+
+  const section = `\n\n${__BUYING_KW_MARKER}\n---\n\n## ${rule.h2}\n\n${rule.intro}\n\n${rule.bullets.map((b) => `- ${b}`).join('\n')}\n\n### Pertanyaan Umum Seputar Layanan & Harga\n\n**${rule.faqQ1}**\n${rule.faqA1}\n\n**${rule.faqQ2}**\n${rule.faqA2}\n`;
+  return `---\n${fm}\n---${body.trimEnd()}${section}`;
+}
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
@@ -369,7 +507,7 @@ export function generateDailyArticles(count = 1) {
 
   for (const item of toPublish) {
     const filePath = path.join(artikelDir, `${item.slug}.md`);
-    fs.writeFileSync(filePath, item.content, 'utf8');
+    fs.writeFileSync(filePath, __enrichBuyingKeywordsMd(item.content, item.slug), 'utf8');
     console.log(`[ARTICLE-GENERATOR] Published new article: ${filePath}`);
     generatedFiles.push(filePath);
   }

@@ -4,7 +4,7 @@ description: 'SOP gulung ulang kawat tembaga (rewinding) motor listrik tegangan 
 publishDate: '31 Oktober 2026'
 author: 'Tim Engineering Mesindo Teknisia'
 category: 'Electrical & Motor'
-tags: ['Rewinding Motor', 'Motor Listrik HV', 'Overhaul Motor', 'Uji Megger', 'Mesindo Teknisia']
+tags: ['Rewinding Motor', 'Motor Listrik HV', 'Overhaul Motor', 'Uji Megger', 'Mesindo Teknisia', 'jasa rewinding motor listrik', 'jasa gulung dinamo industri', 'harga rewinding motor 3 phase', 'bengkel servis motor industri']
 heroImage: '/images/layanan/electrical.webp'
 featured: false
 ---
@@ -64,3 +64,22 @@ Hindari risiko motor terbakar berulang di lini produksi Anda. Percayakan rewindi
 
 - **WhatsApp Konsultasi Electrical:** [0851-8300-2070](https://wa.me/6285183002070?text=Halo%20Mesindo%20Teknisia,%20saya%20ingin%20konsultasi%20rewinding%20motor%20listrik)
 - **Halaman Terkait:** [Layanan Electrical](/layanan/electrical/) | [Fasilitas Workshop](/fasilitas/) | [Permintaan Penawaran](/request-quotation/)
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Rewinding Motor Listrik Industri, Overhaul & Harga Perbaikan
+
+Mencari **jasa rewinding motor listrik 3-phase**, **jasa gulung dinamo industri**, atau **jasa overhaul motor tegangan menengah**? **Mesindo Tekninesia** menggunakan kawat email kelas H, vakum varnish, serta uji megger dan running test sebelum unit diserahkan.
+
+- **Jasa Rewinding Motor AC/DC & Slip Ring**: Material isolasi tahan panas tinggi untuk keandalan operasional nonstop.
+- **Penggantian Bearing, Balancing Rotor & Pengujian Lengkap**: Menekan getaran dan mencegah motor cepat panas kembali.
+- **Layanan Pick-up Unit & Garansi Pengerjaan**: Mendukung kebutuhan darurat pabrik agar downtime lini produksi tetap minimal.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa biaya jasa rewinding motor listrik industri?**
+Biaya rewinding ditentukan oleh daya kW/HP, jumlah pole/RPM, jenis kerusakan gulungan, serta kebutuhan penggantian bearing atau perbaikan rumah bearing. Kami memberikan penawaran setelah inspeksi teknis.
+
+**Apakah setiap hasil rewinding motor listrik disertai pengujian dan garansi?**
+Ya, setiap motor melewati uji tahanan isolasi (megger), uji arus tanpa beban, pengecekan vibrasi, dan disertai garansi pengerjaan tertulis.

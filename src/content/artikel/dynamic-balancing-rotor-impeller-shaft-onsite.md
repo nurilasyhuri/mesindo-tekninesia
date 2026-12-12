@@ -4,7 +4,7 @@ description: 'Layanan dynamic balancing workshop dan on-site di pabrik tanpa bon
 publishDate: '31 Oktober 2026'
 author: 'Tim Engineering Mesindo Teknisia'
 category: 'Dynamic Balancing'
-tags: ['Dynamic Balancing', 'Impeller Blower', 'Vibrasi Mesin', 'ISO 1940', 'Mesindo Teknisia']
+tags: ['Dynamic Balancing', 'Impeller Blower', 'Vibrasi Mesin', 'ISO 1940', 'Mesindo Teknisia', 'jasa bubut cnc presisi', 'jasa machining industri', 'bengkel bubut shaft poros', 'harga jasa bubut cnc']
 heroImage: '/images/layanan/balancing.webp'
 featured: false
 ---
@@ -72,3 +72,22 @@ Amankan keandalan turbin, fan boiler, dan mesin rotasi pabrik Anda bersama spesi
 
 - **WhatsApp Konsultasi Vibrasi:** [0851-8300-2070](https://wa.me/6285183002070?text=Halo%20Mesindo%20Teknisia,%20saya%20butuh%20jasa%20dynamic%20balancing%20rotor)
 - **Halaman Terkait:** [Layanan Dynamic Balancing](/layanan/balancing/) | [Fasilitas Workshop](/fasilitas/) | [Portofolio Proyek](/proyek/)
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Bubut CNC, Machining Presisi & Fabrikasi Komponen Industri
+
+Membutuhkan **jasa bubut CNC presisi**, **jasa machining poros/shaft panjang**, atau **jasa in-situ machining** di lokasi pabrik? **Mesindo Tekninesia** menyediakan layanan rekayasa komponen industri dengan toleransi ketat, material bersertifikat, dan inspeksi dimensi akurat.
+
+- **Jasa Bubut CNC, Milling & Boring Presisi**: Pembuatan maupun rekondisi shaft, bushing, flange, roller, dan housing bearing.
+- **Jasa In-Situ Machining & Line Boring On-Site**: Perbaikan langsung di lokasi tanpa perlu membongkar rangka mesin besar.
+- **Estimasi Biaya & Lead Time Cepat**: Cocok untuk kebutuhan emergency breakdown maupun produksi spare part custom.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Bagaimana cara order jasa bubut CNC atau pembuatan komponen custom di Mesindo Tekninesia?**
+Anda cukup mengirimkan gambar teknik (CAD/PDF) atau sampel fisik komponen yang rusak agar tim engineer kami dapat menghitung spesifikasi material, toleransi, dan penawaran harga.
+
+**Apakah Mesindo Tekninesia melayani pengerjaan machining on-site di kawasan industri?**
+Ya, tim teknisi kami melayani layanan in-situ machining ke berbagai kawasan industri di Jabodetabek, Karawang, Cikarang, Jawa Tengah, Jawa Timur, hingga luar Jawa.

@@ -4,7 +4,7 @@ description: 'Layanan spesialis overhaul gearbox industri di Cilacap, Jawa Tenga
 publishDate: '8 Desember 2026'
 author: 'Tim Engineering Mesindo Teknisia'
 category: 'mechanical'
-tags: ['mesin industri cilacap', 'overhaul gearbox industri', 'service gearbox industri', 'overhaul gearbox flender', 'gearbox sew eurodrive', 'backlash roda gigi', 'alignment poros laser']
+tags: ['mesin industri cilacap', 'overhaul gearbox industri', 'service gearbox industri', 'overhaul gearbox flender', 'gearbox sew eurodrive', 'backlash roda gigi', 'alignment poros laser', 'jasa bubut cnc presisi', 'jasa machining industri', 'bengkel bubut shaft poros', 'harga jasa bubut cnc']
 heroImage: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80'
 featured: false
 ---
@@ -119,3 +119,22 @@ Hindari kerugian berulang akibat *downtime* mesin produksi di kawasan **Cilacap*
 ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Bubut CNC, Machining Presisi & Fabrikasi Komponen Industri
+
+Membutuhkan **jasa bubut CNC presisi**, **jasa machining poros/shaft panjang**, atau **jasa in-situ machining** di lokasi pabrik? **Mesindo Tekninesia** menyediakan layanan rekayasa komponen industri dengan toleransi ketat, material bersertifikat, dan inspeksi dimensi akurat.
+
+- **Jasa Bubut CNC, Milling & Boring Presisi**: Pembuatan maupun rekondisi shaft, bushing, flange, roller, dan housing bearing.
+- **Jasa In-Situ Machining & Line Boring On-Site**: Perbaikan langsung di lokasi tanpa perlu membongkar rangka mesin besar.
+- **Estimasi Biaya & Lead Time Cepat**: Cocok untuk kebutuhan emergency breakdown maupun produksi spare part custom.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Bagaimana cara order jasa bubut CNC atau pembuatan komponen custom di Mesindo Tekninesia?**
+Anda cukup mengirimkan gambar teknik (CAD/PDF) atau sampel fisik komponen yang rusak agar tim engineer kami dapat menghitung spesifikasi material, toleransi, dan penawaran harga.
+
+**Apakah Mesindo Tekninesia melayani pengerjaan machining on-site di kawasan industri?**
+Ya, tim teknisi kami melayani layanan in-situ machining ke berbagai kawasan industri di Jabodetabek, Karawang, Cikarang, Jawa Tengah, Jawa Timur, hingga luar Jawa.
