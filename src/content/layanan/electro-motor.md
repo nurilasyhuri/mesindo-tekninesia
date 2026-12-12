@@ -1,5 +1,5 @@
 ---
-title: "Electro Motor Services"
+title: "Jasa Rewinding & Overhaul Motor Listrik LV/HV"
 shortTitle: "Electro Motor"
 description: "Layanan repair, rewinding, overhaul, testing, dan condition assessment komprehensif untuk motor listrik AC/DC tegangan rendah hingga tegangan tinggi (LV/HV) standar IEEE & EASA."
 category: "electrical"

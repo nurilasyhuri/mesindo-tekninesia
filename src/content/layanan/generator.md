@@ -1,5 +1,5 @@
 ---
-title: "Generator Services"
+title: "Jasa Overhaul & Rewinding Generator Industri"
 shortTitle: "Generator"
 description: "Layanan overhaul, rewinding stator & rotor, reinsulasi, shaft repair, serta condition assessment untuk turbogenerator dan hydrogenerator pembangkit listrik & industri."
 category: "electrical"

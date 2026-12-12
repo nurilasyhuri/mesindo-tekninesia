@@ -1,5 +1,5 @@
 ---
-title: "Testing & Condition Assessment"
+title: "Jasa Testing Diagnostik, NDT & Analisa Vibrasi Mesin"
 shortTitle: "Testing & Assessment"
 description: "Pemeriksaan dan pengujian diagnostik canggih (EL CID, Partial Discharge, Tan Delta, Vibration Analysis, Thermography, Wedge Tightness) untuk mendeteksi anomali equipment sebelum terjadi breakdown."
 category: "testing"

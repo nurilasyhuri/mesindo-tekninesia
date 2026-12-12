@@ -1,5 +1,5 @@
 ---
-title: "Sparepart dan Material Overhaul Motor Listrik Industri"
+title: "Supplier Jual Sparepart & Material Overhaul Motor Listrik"
 shortTitle: "Sparepart Motor Listrik"
 description: "Penyedia sparepart dan material overhaul motor listrik AC 3 fasa industri: bearing SKF/NSK, oil seal, kawat tembaga enamel Class H, isolasi Nomex/Mylar, varnish VPI, terminal block, dan grease tahan panas standar EASA & IEEE."
 category: "component"

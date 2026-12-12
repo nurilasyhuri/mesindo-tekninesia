@@ -1,5 +1,5 @@
 ---
-title: "Repair & Rewinding Motor Listrik Kapal & Bow Thruster"
+title: "Jasa Repair & Rewinding Motor Listrik Kapal & Bow Thruster"
 shortTitle: "Motor Listrik Kapal"
 description: "Jasa repair, rewinding, dan overhaul motor listrik kapal: bow thruster, motor pompa kargo, deck crane, anchor windlass, dan winch dengan isolasi VPI Class H maritim."
 category: "electrical"

@@ -1,5 +1,5 @@
 ---
-title: "High Speed & Dynamic Balancing"
+title: "Jasa Dynamic Balancing & High Speed Balancing 150 Ton"
 shortTitle: "Balancing"
 description: "Fasilitas High Speed Balancing hingga kapasitas 150 ton serta mesin balancing 20 ton, 5 ton, dan 0.5 ton untuk turbin, rotor generator, kompresor, dan rotating equipment industri."
 category: "balancing"

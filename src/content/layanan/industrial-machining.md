@@ -1,5 +1,5 @@
 ---
-title: "Industrial Machining Services"
+title: "Jasa Bubut CNC, Vertikal 6.7M & Machining Industri"
 shortTitle: "Machining"
 description: "Fasilitas permesinan presisi kapasitas raksasa: Vertical Lathe diameter hingga 6.7 meter x tinggi 8 meter, Horizontal Lathe CNC/konvensional panjang hingga 15 meter, dan fabrikasi komponen turbin."
 category: "machining"

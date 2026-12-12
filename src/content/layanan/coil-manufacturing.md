@@ -1,5 +1,5 @@
 ---
-title: "Coil Manufacturing & Electrical Components"
+title: "Jasa Pembuatan Coil & Komponen Elektrikal Industri"
 shortTitle: "Coil & Components"
 description: "Fabrikasi kumparan kawat presisi (*formed coil*), re-insulasi bar stator generator, serta pembuatan dan perbaikan slip ring dan komutator motor DC industri."
 category: "component"

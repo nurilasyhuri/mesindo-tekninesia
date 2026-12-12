@@ -1,5 +1,5 @@
 ---
-title: "Mechanical Services"
+title: "Jasa Perbaikan & Overhaul Gearbox, Pompa & Kompresor"
 shortTitle: "Mechanical"
 description: "Layanan perbaikan, rekondisi, overhaul, dan balancing untuk pompa industri, kompresor, turbocharger, valve, diesel engine, sistem perpipaan, hingga sand blasting."
 category: "mechanical"
