@@ -1,5 +1,5 @@
 ---
-title: 'Rewinding & Overhaul Motor Listrik High Voltage (HV 3.3 kV – 11 kV) di Surabaya & Gresik: Solusi Rekayasa Presisi & Garansi Resmi'
+title: 'Jasa Rewinding & Servis Rewinding & Overhaul Motor Listrik High Voltage (HV 3.3 kV – 11 kV) di Surabaya & Gresik: Solusi Rekayasa Presisi & Garansi Resmi'
 description: 'Layanan spesialis rewinding motor listrik high voltage di Surabaya & Gresik, Jawa Timur (Kawasan SIER, Margomulyo & Manyar JIIPE). Menangani smelter tembaga konsentrat, pabrik pupuk kimia, semen, dan galangan kapal docking dengan standar teknis presisi ISO/IEEE dan tim engineer berpengalaman.'
 publishDate: '29 November 2026'
 author: 'Tim Engineering Mesindo Teknisia'

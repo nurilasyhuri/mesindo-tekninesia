@@ -1,5 +1,5 @@
 ---
-title: 'Service Overhaul Gearbox Industri Pabrik Kelapa Sawit (PKS) & Pabrik Gula'
+title: 'Jasa Overhaul & Perbaikan Service Overhaul Gearbox Industri Pabrik Kelapa Sawit (PKS) & Pabrik Gula'
 description: 'Layanan overhaul gearbox industri reducer tugas berat: Flender, SEW Eurodrive, Hansen, Sumitomo. Penggantian bearing taper roller, re-alignment gigi, dan uji beban.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Engineering Mesindo Teknisia'

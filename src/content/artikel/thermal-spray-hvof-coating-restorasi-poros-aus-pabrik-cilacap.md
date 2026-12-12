@@ -1,5 +1,5 @@
 ---
-title: 'Thermal Spray HVOF & Arc Coating Restorasi Poros Aus Tanpa Deformasi Panas di Cilacap: Solusi Rekayasa Presisi & Garansi Resmi'
+title: 'Jasa Bubut CNC & Thermal Spray HVOF & Arc Coating Restorasi Poros Aus Tanpa Deformasi Panas di Cilacap: Solusi Rekayasa Presisi & Garansi Resmi'
 description: 'Layanan spesialis thermal spray hvof restorasi poros aus di Cilacap, Jawa Tengah (Kawasan Industri Cilacap & Area Kilang RU IV). Menangani kilang pengolahan minyak bumi, terminal bahan bakar curah, dan pembangkit PLTU dengan standar teknis presisi ISO/IEEE dan tim engineer berpengalaman.'
 publishDate: '10 Desember 2026'
 author: 'Tim Engineering Mesindo Teknisia'

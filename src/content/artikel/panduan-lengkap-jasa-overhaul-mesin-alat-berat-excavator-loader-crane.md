@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Lengkap Jasa Overhaul Mesin Alat Berat: Prosedur, Tanda Kerusakan & Biaya'
+title: 'Jasa Overhaul Mesin Alat Berat: Prosedur, Tanda Kerusakan & Biaya'
 description: 'Pelajari tahapan jasa overhaul mesin alat berat untuk excavator, loader, bulldozer, crane. Kenali tanda turun mesin, estimasi biaya, dan prosedur uji performa.'
 publishDate: '27 November 2026'
 author: 'Tim Engineering Mesindo Teknisia'

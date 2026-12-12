@@ -1,5 +1,5 @@
 ---
-title: 'Fabrikasi Drum Rotary Dryer & Sistem Belt Conveyor Industri Heavy-Duty di Cilegon: Solusi Rekayasa Presisi & Garansi Resmi'
+title: 'Jasa Overhaul & Perbaikan Fabrikasi Drum Rotary Dryer & Sistem Belt Conveyor Industri Heavy-Duty di Cilegon: Solusi Rekayasa Presisi & Garansi Resmi'
 description: 'Layanan spesialis fabrikasi rotary dryer belt conveyor di Cilegon, Banten (Kawasan Krakatau Steel, Ciwandan & Bojonegara). Menangani industri baja terintegrasi, pabrik petrokimia, dan PLTU batubara pesisir dengan standar teknis presisi ISO/IEEE dan tim engineer berpengalaman.'
 publishDate: '28 November 2026'
 author: 'Tim Engineering Mesindo Teknisia'

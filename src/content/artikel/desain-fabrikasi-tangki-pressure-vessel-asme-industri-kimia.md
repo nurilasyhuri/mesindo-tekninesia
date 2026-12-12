@@ -1,5 +1,5 @@
 ---
-title: 'Desain & Fabrikasi Tangki Pressure Vessel Standar ASME untuk Industri Kimia & Makanan'
+title: 'Jasa Overhaul & Perbaikan Desain & Fabrikasi Tangki Pressure Vessel Standar ASME untuk Industri Kimia & Makanan'
 description: 'Panduan teknis perancangan pressure vessel bertekanan: pemilihan plat baja boiler SA516 Gr 70 vs SUS316L, perhitungan tebal shell & head torispherical, serta uji NDT radiografi.'
 publishDate: '01 November 2026'
 author: 'Tim Engineering Mesindo Teknisia'

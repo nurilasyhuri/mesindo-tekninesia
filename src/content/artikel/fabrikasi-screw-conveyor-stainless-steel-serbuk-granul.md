@@ -1,5 +1,5 @@
 ---
-title: 'Fabrikasi Screw Conveyor Stainless Steel SUS304 untuk Material Serbuk & Granul'
+title: 'Jasa Overhaul & Perbaikan Fabrikasi Screw Conveyor Stainless Steel SUS304 untuk Material Serbuk & Granul'
 description: 'Panduan teknis perancangan screw conveyor stainless steel industri makanan & kimia: perhitungan pitch spiral, debit ton per jam, motor gear, dan seal anti bocor.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Engineering Mesindo Teknisia'

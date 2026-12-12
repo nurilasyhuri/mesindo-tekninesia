@@ -1,5 +1,5 @@
 ---
-title: 'Rewinding & Overhaul Motor Listrik High Voltage (HV 3.3 kV – 11 kV) di Cilacap: Solusi Rekayasa Presisi & Garansi Resmi'
+title: 'Jasa Rewinding & Servis Rewinding & Overhaul Motor Listrik High Voltage (HV 3.3 kV – 11 kV) di Cilacap: Solusi Rekayasa Presisi & Garansi Resmi'
 description: 'Layanan spesialis rewinding motor listrik high voltage di Cilacap, Jawa Tengah (Kawasan Industri Cilacap & Area Kilang RU IV). Menangani kilang pengolahan minyak bumi, terminal bahan bakar curah, dan pembangkit PLTU dengan standar teknis presisi ISO/IEEE dan tim engineer berpengalaman.'
 publishDate: '6 Desember 2026'
 author: 'Tim Engineering Mesindo Teknisia'

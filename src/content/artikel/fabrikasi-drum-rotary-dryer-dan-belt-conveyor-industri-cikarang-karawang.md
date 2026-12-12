@@ -1,5 +1,5 @@
 ---
-title: 'Fabrikasi Drum Rotary Dryer & Sistem Belt Conveyor Industri Heavy-Duty di Cikarang & Karawang: Solusi Rekayasa Presisi & Garansi Resmi'
+title: 'Jasa Overhaul & Perbaikan Fabrikasi Drum Rotary Dryer & Sistem Belt Conveyor Industri Heavy-Duty di Cikarang & Karawang: Solusi Rekayasa Presisi & Garansi Resmi'
 description: 'Layanan spesialis fabrikasi rotary dryer belt conveyor di Cikarang & Karawang, Jawa Barat (Kawasan Jababeka, EJIP, KIIC & Suryacipta). Menangani pabrik perakitan otomotif, baja canai dingin, stamping press, dan manufaktur elektronik dengan standar teknis presisi ISO/IEEE dan tim engineer berpengalaman.'
 publishDate: '21 November 2026'
 author: 'Tim Engineering Mesindo Teknisia'

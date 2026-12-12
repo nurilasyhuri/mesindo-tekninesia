@@ -1,5 +1,5 @@
 ---
-title: 'Thermal Spray HVOF & Arc Coating Restorasi Poros Aus Tanpa Deformasi Panas di Cikarang & Karawang: Solusi Rekayasa Presisi & Garansi Resmi'
+title: 'Jasa Bubut CNC & Thermal Spray HVOF & Arc Coating Restorasi Poros Aus Tanpa Deformasi Panas di Cikarang & Karawang: Solusi Rekayasa Presisi & Garansi Resmi'
 description: 'Layanan spesialis thermal spray hvof restorasi poros aus di Cikarang & Karawang, Jawa Barat (Kawasan Jababeka, EJIP, KIIC & Suryacipta). Menangani pabrik perakitan otomotif, baja canai dingin, stamping press, dan manufaktur elektronik dengan standar teknis presisi ISO/IEEE dan tim engineer berpengalaman.'
 publishDate: '19 November 2026'
 author: 'Tim Engineering Mesindo Teknisia'

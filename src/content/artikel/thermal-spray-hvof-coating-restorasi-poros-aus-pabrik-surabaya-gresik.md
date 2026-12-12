@@ -1,5 +1,5 @@
 ---
-title: 'Thermal Spray HVOF & Arc Coating Restorasi Poros Aus Tanpa Deformasi Panas di Surabaya & Gresik: Solusi Rekayasa Presisi & Garansi Resmi'
+title: 'Jasa Bubut CNC & Thermal Spray HVOF & Arc Coating Restorasi Poros Aus Tanpa Deformasi Panas di Surabaya & Gresik: Solusi Rekayasa Presisi & Garansi Resmi'
 description: 'Layanan spesialis thermal spray hvof restorasi poros aus di Surabaya & Gresik, Jawa Timur (Kawasan SIER, Margomulyo & Manyar JIIPE). Menangani smelter tembaga konsentrat, pabrik pupuk kimia, semen, dan galangan kapal docking dengan standar teknis presisi ISO/IEEE dan tim engineer berpengalaman.'
 publishDate: '4 Desember 2026'
 author: 'Tim Engineering Mesindo Teknisia'

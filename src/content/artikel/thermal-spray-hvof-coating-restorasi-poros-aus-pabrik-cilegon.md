@@ -1,5 +1,5 @@
 ---
-title: 'Thermal Spray HVOF & Arc Coating Restorasi Poros Aus Tanpa Deformasi Panas di Cilegon: Solusi Rekayasa Presisi & Garansi Resmi'
+title: 'Jasa Bubut CNC & Thermal Spray HVOF & Arc Coating Restorasi Poros Aus Tanpa Deformasi Panas di Cilegon: Solusi Rekayasa Presisi & Garansi Resmi'
 description: 'Layanan spesialis thermal spray hvof restorasi poros aus di Cilegon, Banten (Kawasan Krakatau Steel, Ciwandan & Bojonegara). Menangani industri baja terintegrasi, pabrik petrokimia, dan PLTU batubara pesisir dengan standar teknis presisi ISO/IEEE dan tim engineer berpengalaman.'
 publishDate: '26 November 2026'
 author: 'Tim Engineering Mesindo Teknisia'

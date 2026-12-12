@@ -1,5 +1,5 @@
 ---
-title: 'Fabrikasi Drum Rotary Dryer & Sistem Belt Conveyor Industri Heavy-Duty di Surabaya & Gresik: Solusi Rekayasa Presisi & Garansi Resmi'
+title: 'Jasa Overhaul & Perbaikan Fabrikasi Drum Rotary Dryer & Sistem Belt Conveyor Industri Heavy-Duty di Surabaya & Gresik: Solusi Rekayasa Presisi & Garansi Resmi'
 description: 'Layanan spesialis fabrikasi rotary dryer belt conveyor di Surabaya & Gresik, Jawa Timur (Kawasan SIER, Margomulyo & Manyar JIIPE). Menangani smelter tembaga konsentrat, pabrik pupuk kimia, semen, dan galangan kapal docking dengan standar teknis presisi ISO/IEEE dan tim engineer berpengalaman.'
 publishDate: '5 Desember 2026'
 author: 'Tim Engineering Mesindo Teknisia'

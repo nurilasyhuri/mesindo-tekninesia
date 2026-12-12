@@ -1,5 +1,5 @@
 ---
-title: "Overhaul Generator dan Mesin Kapal"
+title: "Jasa Overhaul & Perbaikan Generator dan Mesin Kapal"
 description: "Panduan teknis overhaul generator kapal, main engine, bow thruster, dan turbocharger maritim sesuai standar EASA, IEC, dan kelas kapal."
 publishDate: "2026-12-07"
 author: "Tim Engineering Mesindo Teknisia"
