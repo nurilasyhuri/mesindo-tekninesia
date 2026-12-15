@@ -1,6 +1,6 @@
 ---
-title: 'Jasa Overhaul & Perbaikan Desain & Fabrikasi Tangki Pressure Vessel Standar ASME untuk Industri Kimia & Makanan'
-description: 'Panduan teknis perancangan pressure vessel bertekanan: pemilihan plat baja boiler SA516 Gr 70 vs SUS316L, perhitungan tebal shell & head torispherical, serta uji NDT radiografi.'
+title: "Jasa Desain & Fabrikasi Tangki Pressure Vessel Standar ASME Industri Kimia"
+description: "Jasa desain & fabrikasi tangki pressure vessel standar ASME Section VIII (carbon steel & SUS304/316) untuk pabrik kimia, migas & makanan. Uji NDT & hydrotest."
 publishDate: '01 November 2026'
 author: 'Tim Engineering Mesindo Teknisia'
 category: 'Machining & Fabrikasi'
@@ -8,7 +8,11 @@ tags: ["pressure vessel", "tangki bertekanan", "fabrikasi tangki industri", "sta
 heroImage: 'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80'
 ---
 
-# Desain & Fabrikasi Tangki Pressure Vessel Standar ASME untuk Industri Kimia & Makanan
+## Jawaban Singkat
+
+Mesindo Teknisia melayani jasa desain, kalkulasi ketebalan pelat, dan fabrikasi tangki bertekanan (*pressure vessel*) berstandar ASME Section VIII Div. 1 untuk industri kimia, petrokimia, dan makanan/minuman. Setiap unit melalui uji pengelasan NDT (RT/UT/PT) dan *hydrostatic test* 1,3×–1,5× tekanan desain.
+
+---
 
 Mengoperasikan tangki bertekanan (*pressure vessel*) seperti tabung deaerator boiler, tangki reaktor kimia, tangki kompresor udara (*air receiver tank*), atau bejana autoklaf sterilisasi makanan membawa risiko keselamatan kerja level tertinggi di lantai pabrik. Kegagalan struktur akibat lasan yang retak halus (*micro-fissures*) atau penipisan dinding plat karena korosi dapat memicu ledakan dahsyat berenergi pneumatik tinggi.
 

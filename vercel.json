@@ -1,5 +1,77 @@
 {
   "framework": "astro",
   "buildCommand": "astro check && astro build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/artikel/dynamic-balancing-onsite-impeller-fan-blower-rotor-:city",
+      "destination": "/artikel/dynamic-balancing-rotor-impeller-shaft-onsite/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/dynamic-balancing-onsite-impeller-fan-blower-rotor-:city/",
+      "destination": "/artikel/dynamic-balancing-rotor-impeller-shaft-onsite/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/fabrikasi-drum-rotary-dryer-dan-belt-conveyor-industri-:city",
+      "destination": "/artikel/fabrikasi-drum-rotary-dryer-dan-belt-conveyor-industri/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/fabrikasi-drum-rotary-dryer-dan-belt-conveyor-industri-:city/",
+      "destination": "/artikel/fabrikasi-drum-rotary-dryer-dan-belt-conveyor-industri/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-bubut-cnc-shaft-poros-panjang-machining-presisi-:city",
+      "destination": "/artikel/jasa-bubut-cnc-presisi-sparepart-mesin-industri/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-bubut-cnc-shaft-poros-panjang-machining-presisi-:city/",
+      "destination": "/artikel/jasa-bubut-cnc-presisi-sparepart-mesin-industri/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/on-site-machining-line-boring-dan-flange-facing-lapangan-:city",
+      "destination": "/artikel/machining-insitu-line-boring-flange-facing-lapangan/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/on-site-machining-line-boring-dan-flange-facing-lapangan-:city/",
+      "destination": "/artikel/machining-insitu-line-boring-flange-facing-lapangan/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/overhaul-gearbox-helical-planetary-industri-heavy-duty-:city",
+      "destination": "/artikel/service-overhaul-gearbox-industri-pabrik-kelapa-sawit/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/overhaul-gearbox-helical-planetary-industri-heavy-duty-:city/",
+      "destination": "/artikel/service-overhaul-gearbox-industri-pabrik-kelapa-sawit/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/rewinding-overhaul-motor-listrik-high-voltage-6kv-:city",
+      "destination": "/artikel/rewinding-overhaul-motor-listrik-high-voltage/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/rewinding-overhaul-motor-listrik-high-voltage-6kv-:city/",
+      "destination": "/artikel/rewinding-overhaul-motor-listrik-high-voltage/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/thermal-spray-hvof-coating-restorasi-poros-aus-pabrik-:city",
+      "destination": "/artikel/thermal-spray-hvof-coating-restorasi-poros-aus-pabrik/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/thermal-spray-hvof-coating-restorasi-poros-aus-pabrik-:city/",
+      "destination": "/artikel/thermal-spray-hvof-coating-restorasi-poros-aus-pabrik/",
+      "permanent": true
+    }
+  ]
 }

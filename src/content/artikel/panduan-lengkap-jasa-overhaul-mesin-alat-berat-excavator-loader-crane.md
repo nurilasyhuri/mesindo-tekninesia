@@ -1,12 +1,18 @@
 ---
 title: 'Jasa Overhaul Mesin Alat Berat: Prosedur, Tanda Kerusakan & Biaya'
-description: 'Pelajari tahapan jasa overhaul mesin alat berat untuk excavator, loader, bulldozer, crane. Kenali tanda turun mesin, estimasi biaya, dan prosedur uji performa.'
+description: "Jasa overhaul mesin alat berat (excavator, wheel loader, bulldozer, crane): prosedur top/general overhaul, kalibrasi injector, dan rekondisi hidrolik."
 publishDate: '27 November 2026'
 author: 'Tim Engineering Mesindo Teknisia'
 category: 'Overhaul Alat Berat'
 tags: ['Overhaul Alat Berat', 'Turun Mesin Excavator', 'Service Alat Berat', 'Mesin Diesel Industri', 'Mesindo Teknisia', 'jasa overhaul gearbox industri', 'jasa perbaikan mesin pabrik', 'bengkel rekayasa mesin industri', 'harga overhaul mesin industri']
 heroImage: '/images/jasa-overhaul-mesin-alat-berat.webp'
 featured: true
+---
+
+## Jawaban Singkat
+
+Overhaul mesin alat berat diperlukan ketika jam kerja menyentuh 8.000–12.000 HM atau muncul gejala blow-by tinggi, asap pekat, dan tenaga hidrolik drop. Tim mekanik Mesindo Teknisia menangani inspeksi on-site, penggantian liner/piston/bearing, kalibrasi common rail, hingga uji performa beban.
+
 ---
 
 Mesin diesel pada alat berat konstruksi, pertambangan, dan perkebunan merupakan jantung penggerak seluruh siklus produksi proyek. Excavator, wheel loader, bulldozer, motor grader, hingga crane dituntut bekerja di bawah beban torsi tinggi secara berkelanjutan di tengah terpaan debu silika, panas ekstrem, dan kelembapan tinggi.

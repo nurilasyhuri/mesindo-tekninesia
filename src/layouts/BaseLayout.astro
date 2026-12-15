@@ -1,5 +1,6 @@
 ---
 import SeoHead from '../components/common/SeoHead.astro';
+import AnalyticsTracker from '../components/common/AnalyticsTracker.astro';
 import Header from '../components/common/Header.astro';
 import Footer from '../components/common/Footer.astro';
 import MobileStickyBar from '../components/common/MobileStickyBar.astro';
@@ -43,6 +44,7 @@ const isHomePage = Astro.url.pathname === '/' || Astro.url.pathname === '';
       jsonLd={jsonLd}
       noindex={noindex}
     />
+    <AnalyticsTracker />
   </head>
   <body class="bg-white text-slate-900 antialiased selection:bg-brand-100 selection:text-brand-900 font-sans flex flex-col min-h-screen">
     <Header isHomePage={isHomePage} />

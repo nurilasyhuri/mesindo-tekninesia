@@ -1,6 +1,6 @@
 ---
 title: "Jual Trafo Baru/Rekondisi Bergaransi, Panel Cubicle 20 kV, Service Trafo & Genset"
-description: "Panduan pengadaan trafo baru/rekondisi bergaransi, panel cubicle 20 kV, service trafo, ganti paking, jointing, purifikasi & tambah oli, perbaikan bushing, dan genset."
+description: "Jual trafo baru & rekondisi bergaransi (50–5.000 kVA), panel cubicle 20 kV, jasa purifikasi oli, rewinding trafo, jointing kabel TM, dan service genset."
 publishDate: "2026-12-12"
 author: "Tim Engineering Mesindo Teknisia"
 category: "Power Equipment"
@@ -17,6 +17,12 @@ tags:
   - jasa service dan pengadaan genset
 heroImage: "/images/gallery-transformer-overhaul.webp"
 featured: true
+---
+
+## Jawaban Singkat
+
+Mesindo Teknisia melayani pengadaan trafo distribusi baru/rekondisi bergaransi (50–5.000 kVA), perakitan panel cubicle 20 kV, jasa purifikasi & penggantian oli trafo, jointing/terminasi kabel tegangan menengah, serta overhaul genset industri untuk pabrik dan gedung komersial.
+
 ---
 
 > **Ringkasan Cepat:** Menjaga keandalan gardu listrik pabrik membutuhkan kombinasi **pengadaan trafo baru/rekondisi bergaransi**, **panel cubicle 20 kV**, pekerjaan **assembly & instal trafo**, **jointing kabel TM**, pemeliharaan oli & fisik trafo (**purifikasi oli**, **penambahan oli**, **penggantian paking**, **perbaikan bushing**), serta kesiapan **service dan pengadaan genset** sebagai daya cadangan.

@@ -1,12 +1,18 @@
 ---
-title: 'Jasa Overhaul & Perbaikan Service Overhaul Gearbox Industri Pabrik Kelapa Sawit (PKS) & Pabrik Gula'
-description: 'Layanan overhaul gearbox industri reducer tugas berat: Flender, SEW Eurodrive, Hansen, Sumitomo. Penggantian bearing taper roller, re-alignment gigi, dan uji beban.'
+title: "Jasa Service & Overhaul Gearbox Industri Pabrik Kelapa Sawit & Pabrik Gula"
+description: "Jasa service & overhaul gearbox helical/planetary heavy-duty (Flender, SEW, Hansen, Sumitomo) untuk pabrik kelapa sawit (PKS), pabrik gula, dan semen."
 publishDate: '31 Oktober 2026'
 author: 'Tim Engineering Mesindo Teknisia'
 category: 'Overhaul Gearbox'
 tags: ['Overhaul Gearbox', 'Gearbox Industri', 'Pabrik Kelapa Sawit', 'Pabrik Gula', 'Mesindo Teknisia', 'jasa dynamic balancing on site', 'jasa balancing impeller blower', 'jasa laser shaft alignment', 'harga jasa balancing industri']
 heroImage: '/images/layanan/mechanical.webp'
 featured: false
+---
+
+## Jawaban Singkat
+
+Overhaul gearbox industri heavy-duty (helical, bevel, planetary) meliputi pembongkaran, NDT gigi pinion/bull gear, penggantian bearing & oil seal, fabrikasi gear pengganti bila aus, hingga pengujian temperatur dan vibrasi tanpa beban (*no-load running test*) sebelum dikirim kembali ke pabrik.
+
 ---
 
 Gearbox peredam putaran (*speed reducer*) tugas berat merupakan urat nadi transmisi mekanis di pabrik kelapa sawit (PKS) dan pabrik gula. Komponen ini bekerja memikul beban torsi masif tanpa henti untuk menggerakkan stasiun thresher drum, screw press pemeras tandan buah sawit, digester, elevator timba, hingga roll gilingan tebu. Di bawah terpaan getaran kuat dan suhu oli yang kerap melampaui 80°C, keausan mekanis adalah keniscayaan yang harus dimitigasi.

@@ -1,12 +1,18 @@
 ---
 title: 'Jasa Dynamic Balancing Rotor, Impeller Blower & Shaft On-Site Standar ISO 1940'
-description: 'Layanan dynamic balancing workshop dan on-site di pabrik tanpa bongkar total. Standar ISO 1940 Grade G2.5/G6.3 untuk impeller blower, rotor motor, dan puli.'
+description: "Jasa dynamic balancing on-site & workshop untuk rotor turbin, impeller fan, blower, dan shaft industri standar ISO 1940 G2.5/G6.3 kapasitas hingga 150 ton."
 publishDate: '31 Oktober 2026'
 author: 'Tim Engineering Mesindo Teknisia'
 category: 'Dynamic Balancing'
 tags: ['Dynamic Balancing', 'Impeller Blower', 'Vibrasi Mesin', 'ISO 1940', 'Mesindo Teknisia', 'jasa bubut cnc presisi', 'jasa machining industri', 'bengkel bubut shaft poros', 'harga jasa bubut cnc']
 heroImage: '/images/layanan/balancing.webp'
 featured: false
+---
+
+## Jawaban Singkat
+
+Jasa dynamic balancing on-site menghilangkan vibrasi berlebih akibat ketidakseimbangan massa pada impeller fan, blower, rotor motor, dan turbin tanpa membongkar total unit dari dudukannya. Mesindo Teknisia mengacu pada standar ISO 1940-1 (G2.5 & G6.3) dengan kapasitas workshop hingga 150 ton.
+
 ---
 
 Getaran berlebih (*high vibration*) pada mesin-mesin rotasi industri—seperti induced draft (ID) fan boiler, blower sentrifugal, rotor turbin uap, roller roll mill, hingga poros baling-baling kapal—merupakan tanda bahaya nomor satu yang mengancam keutuhan mekanikal pabrik. Sebanyak **50% kerusakan dini bantalan (*bearing failure*) dan retak kelelahan pada poros (*fatigue crack*) berakar dari satu masalah utama: ketidakseimbangan massa putar (*unbalance*)**.

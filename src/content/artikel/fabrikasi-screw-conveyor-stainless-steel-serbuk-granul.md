@@ -1,6 +1,6 @@
 ---
-title: 'Jasa Overhaul & Perbaikan Fabrikasi Screw Conveyor Stainless Steel SUS304 untuk Material Serbuk & Granul'
-description: 'Panduan teknis perancangan screw conveyor stainless steel industri makanan & kimia: perhitungan pitch spiral, debit ton per jam, motor gear, dan seal anti bocor.'
+title: "Jasa Fabrikasi Screw Conveyor Stainless Steel SUS304 untuk Serbuk & Granul"
+description: "Jasa fabrikasi screw conveyor stainless steel SUS304/316 food-grade & heavy-duty untuk transfer serbuk, tepung, granul, dan sludge pabrik se-Indonesia."
 publishDate: '31 Oktober 2026'
 author: 'Tim Engineering Mesindo Teknisia'
 category: 'Conveyor & Automation'
@@ -8,7 +8,11 @@ tags: ["screw conveyor", "conveyor stainless", "screw feeder", "mesin industri t
 heroImage: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80'
 ---
 
-# Fabrikasi Screw Conveyor Stainless Steel SUS304 untuk Material Serbuk & Granul
+## Jawaban Singkat
+
+Screw conveyor stainless steel SUS304/SUS316 dirancang khusus untuk memindahkan material serbuk, granul, tepung, hingga sludge secara tertutup, higienis, dan bebas tumpah. Mesindo Teknisia memfabrikasi flight pitch custom, trough U/tubular, hanger bearing, hingga drive gearbox sesuai kapasitas ton/jam pabrik Anda.
+
+---
 
 Dalam industri pengolahan tepung pangan, bumbu bubuk, pakan ternak, dan bahan kimia granul, memindahkan material curah kering (*dry bulk materials*) secara kontinu menuntut sistem konveyor yang kedap debu, higienis, dan tidak menyebabkan segregasi partikel. **Screw conveyor (ulir konveyor auger)** berbahan stainless steel food-grade SUS304 atau SUS316L merupakan pilihan paling efisien karena mampu memindahkan serbuk pada posisi horizontal maupun sudut inklinasi miring hingga 45 derajat tanpa tumpah dan tanpa menimbulkan polusi debu di lantai pabrik.
 

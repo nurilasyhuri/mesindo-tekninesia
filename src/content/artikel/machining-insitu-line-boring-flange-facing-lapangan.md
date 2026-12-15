@@ -1,12 +1,18 @@
 ---
 title: 'Jasa In-Situ Machining: On-Site Line Boring & Flange Facing Tanpa Bongkar Pabrik'
-description: 'Layanan pemesinan di tempat (in-situ on-site machining). Line boring dudukan bearing, flange facing pipa migas, dan milling pondasi mesin tanpa membongkar struktur pabrik.'
+description: "Jasa in-situ machining on-site: portable line boring, flange facing, dan shaft journal turning langsung di lokasi pabrik/kapal tanpa bongkar mesin berat."
 publishDate: '31 Oktober 2026'
 author: 'Tim Engineering Mesindo Teknisia'
 category: 'In-Situ Machining'
 tags: ['In-Situ Machining', 'Line Boring', 'Flange Facing', 'Pemesinan On-Site', 'Mesindo Teknisia', 'jasa bubut cnc presisi', 'jasa machining industri', 'bengkel bubut shaft poros', 'harga jasa bubut cnc']
 heroImage: '/images/layanan/machining.webp'
 featured: false
+---
+
+## Jawaban Singkat
+
+In-situ machining (portable line boring & flange facing) memungkinkan perbaikan lubang housing bearing, permukaan flange pipa/valve, dan dudukan mesin berat langsung di lokasi pabrik, pembangkit, atau galangan kapal—memangkas downtime shutdown hingga 70% dibanding pengiriman ke workshop.
+
 ---
 
 Ketika rumah bantalan (*bearing housing*) pada frame mesin press berbobot 50 ton aus oblak, atau sambungan flange pipa reaktor kilang petrokimia mengalami korosi bopeng sehingga bocor gas bertekanan tinggi, membawa struktur raksasa tersebut ke bengkel bubut konvensional adalah hal yang mustahil secara teknis dan logistik. Biaya pembongkaran gedung, sewa mobile crane raksasa, dan waktu henti pabrik (*plant turnaround shutdown*) sanggup menelan kerugian hingga ratusan juta rupiah per hari.

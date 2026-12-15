@@ -1,12 +1,18 @@
 ---
 title: 'Jasa Bubut CNC Presisi & Fabrikasi Spare Part Mesin Industri Custom Se-Indonesia'
-description: 'Layanan bengkel bubut CNC presisi toleransi mikron (+-0.005mm), reverse engineering spare part mesin pabrik yang langka, milling 4-axis, dan heat treatment.'
+description: "Jasa bubut CNC presisi, horizontal lathe hingga 15 m, vertical lathe 6,7 m, dan fabrikasi spare part custom (shaft, gear, bushing) untuk pabrik se-Indonesia."
 publishDate: '31 Oktober 2026'
 author: 'Tim Engineering Mesindo Teknisia'
 category: 'Machining & Bubut'
 tags: ['Bubut CNC', 'Mesin Industri', 'Spare Part Custom', 'Reverse Engineering', 'Mesindo Teknisia', 'jasa bubut cnc presisi', 'jasa machining industri', 'bengkel bubut shaft poros', 'harga jasa bubut cnc']
 heroImage: '/images/layanan/machining.webp'
 featured: true
+---
+
+## Jawaban Singkat
+
+Mesindo Teknisia menyediakan jasa bubut CNC presisi dan konvensional kapasitas berat (horizontal lathe hingga 15 meter & vertical lathe 6,7 meter) untuk pembuatan shaft panjang, roda gigi, bushing, dan reverse-engineering spare part mesin industri yang sudah discontinue.
+
 ---
 
 Dalam operasional manufaktur pabrik modern—mulai dari lini pengolahan kelapa sawit, pabrik semen, kertas, makanan-minuman, hingga perkapalan—kendala paling merugikan adalah berhentinya lini produksi (*machine downtime*) akibat kerusakan satu komponen roda gigi atau poros as. Masalah menjadi semakin rumit jika mesin tersebut merupakan unit impor generasi lama yang suku cadangnya sudah tidak diproduksi lagi oleh pabrikan aslinya (*discontinued OEM*), atau memerlukan waktu tunggu pengiriman (*indent*) hingga 3 sampai 6 bulan dari luar negeri.

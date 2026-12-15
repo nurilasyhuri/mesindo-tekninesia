@@ -1,6 +1,6 @@
 ---
 title: "Jasa Overhaul & Perbaikan Generator dan Mesin Kapal"
-description: "Panduan teknis overhaul generator kapal, main engine, bow thruster, dan turbocharger maritim sesuai standar EASA, IEC, dan kelas kapal."
+description: "Jasa overhaul generator, mesin induk kapal (main engine), dan rewinding alternator marine untuk armada pelayaran, galangan, dan offshore se-Indonesia."
 publishDate: "2026-12-07"
 author: "Tim Engineering Mesindo Teknisia"
 category: "Marine Engineering"
@@ -16,6 +16,12 @@ tags:
   - "bengkel servis motor industri"
 heroImage: "/images/service-generator-kapal.webp"
 featured: true
+---
+
+## Jawaban Singkat
+
+Overhaul mesin induk kapal (*main engine*), auxiliary engine, dan rewinding generator marine wajib dilakukan secara terjadwal saat docking maupun on-board untuk menjaga keandalan pelayaran. Mesindo Teknisia menyediakan VPI insulation, dynamic balancing rotor, serta uji Megger & load bank test.
+
 ---
 
 ## Mengapa Perawatan & Overhaul Mesin Kapal Bersifat Kritikal?

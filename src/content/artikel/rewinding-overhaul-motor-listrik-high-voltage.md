@@ -1,12 +1,18 @@
 ---
 title: 'Jasa Rewinding & Overhaul Motor Listrik High Voltage (HV/LV) Pabrik Industri'
-description: 'SOP gulung ulang kawat tembaga (rewinding) motor listrik tegangan rendah dan tinggi (380V - 6.6kV). Uji Megger, Surge Test, VPI, dan balancing rotor dinamis.'
+description: "Jasa rewinding & overhaul motor listrik High Voltage (3,3 kV / 6,6 kV / 11 kV) dan Low Voltage dengan VPI impregnation chamber, coil manufacturing & uji Megger."
 publishDate: '31 Oktober 2026'
 author: 'Tim Engineering Mesindo Teknisia'
 category: 'Electrical & Motor'
 tags: ['Rewinding Motor', 'Motor Listrik HV', 'Overhaul Motor', 'Uji Megger', 'Mesindo Teknisia', 'jasa rewinding motor listrik', 'jasa gulung dinamo industri', 'harga rewinding motor 3 phase', 'bengkel servis motor industri']
 heroImage: '/images/layanan/electrical.webp'
 featured: false
+---
+
+## Jawaban Singkat
+
+Rewinding motor listrik High Voltage (3,3–11 kV) dan Low Voltage di Mesindo Teknisia menggunakan manufaktur kumparan presisi (*coil manufacturing*) dengan isolasi Class H dan proses *Vacuum Pressure Impregnation* (VPI), diikuti pengujian lengkap Megger, Polarization Index (PI), Surge Test, dan dynamic balancing.
+
 ---
 
 Motor induksi tiga fasa berkapasitas besar (mulai dari 55 kW hingga motor raksasa tegangan menengah 3,3 kV – 6,6 kV bertenaga 1.500 kW) adalah jantung penggerak utama pada pabrik semen, kiln batu bara, pompa injeksi air kilang migas, shredder tebu pabrik gula, hingga digester kelapa sawit. Mengganti motor industri berskala masif ini dengan unit baru tidak hanya menuntut anggaran miliaran rupiah, tetapi juga terkendala *delivery time* pabrikan luar negeri yang mencapai 6 hingga 9 bulan.
