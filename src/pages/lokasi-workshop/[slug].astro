@@ -1,0 +1,488 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { COMPANY_INFO } from '../../data/companyInfo';
+import { WORKSHOP_PROFILES } from '../../data/workshopProfiles';
+import { generateGeneralInquiryUrl } from '../../utils/whatsapp';
+
+export function getStaticPaths() {
+  return COMPANY_INFO.workshops.map((workshop) => ({
+    params: { slug: workshop.id },
+    props: { workshop },
+  }));
+}
+
+const { workshop } = Astro.props;
+const profile = WORKSHOP_PROFILES[workshop.id];
+
+if (!profile) {
+  throw new Error(`Missing workshop profile for id: ${workshop.id}`);
+}
+
+const allServices = await getCollection('layanan');
+const relatedServices = profile.recommendedServices
+  .map((slug) => allServices.find((s) => s.slug === slug))
+  .filter((s): s is NonNullable<typeof s> => Boolean(s));
+
+const allArticles = await getCollection('artikel');
+const relatedArticles = profile.recommendedArticles
+  .map((slug) => allArticles.find((a) => a.slug === slug))
+  .filter((a): a is NonNullable<typeof a> => Boolean(a));
+
+const otherWorkshops = COMPANY_INFO.workshops.filter((w) => w.id !== workshop.id);
+const branchWaUrl = generateGeneralInquiryUrl(`workshop-${workshop.id}`);
+const canonicalUrl = `https://mesindoteknisia.com/lokasi-workshop/${workshop.id}/`;
+
+const workshopJsonLd = [
+  {
+    '@type': ['LocalBusiness', 'EngineeringService'],
+    '@id': `${canonicalUrl}#workshop`,
+    name: `${COMPANY_INFO.name} - ${workshop.name}`,
+    url: canonicalUrl,
+    image: `https://mesindoteknisia.com${profile.heroImage}`,
+    description: profile.seoDescription,
+    telephone: COMPANY_INFO.contact.phoneFormatted,
+    email: COMPANY_INFO.contact.email,
+    parentOrganization: {
+      '@id': 'https://mesindoteknisia.com/#organization',
+    },
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: profile.addressLocality,
+      addressRegion: profile.addressRegion,
+      addressCountry: 'ID',
+    },
+    areaServed: profile.coverageAreas.map((area) => ({
+      '@type': 'AdministrativeArea',
+      name: area,
+    })),
+    knowsAbout: workshop.capabilities,
+  },
+  {
+    '@type': 'FAQPage',
+    '@id': `${canonicalUrl}#faq`,
+    mainEntity: profile.faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title={profile.seoTitle}
+  description={profile.seoDescription}
+  canonical={canonicalUrl}
+  image={profile.heroImage}
+  jsonLd={workshopJsonLd}
+>
+  <!-- Breadcrumb -->
+  <div class="bg-white border-b border-slate-200 py-3.5 px-4 sm:px-6 lg:px-8 font-sans">
+    <div class="max-w-7xl mx-auto">
+      <nav class="flex flex-wrap items-center gap-2 text-xs text-slate-500" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-slate-900 transition-colors">Beranda</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lokasi-workshop/" class="hover:text-slate-900 transition-colors">Lokasi Workshop</a>
+        <span aria-hidden="true">/</span>
+        <span class="text-slate-900 font-semibold">{profile.cityLabel}</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="bg-slate-50 border-b border-slate-200/80 py-12 sm:py-16 px-4 sm:px-6 lg:px-8 font-sans">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      <div class="lg:col-span-7 space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-[11px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 bg-white border border-slate-200 text-brand-700">
+            {workshop.region}
+          </span>
+          {workshop.isMainOffice && (
+            <span class="text-[11px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 bg-slate-950 text-white">
+              Kantor Pusat
+            </span>
+          )}
+          {workshop.area && (
+            <span class="text-[11px] font-mono font-semibold px-2.5 py-0.5 bg-brand-50 border border-brand-200 text-brand-800">
+              {workshop.area}
+            </span>
+          )}
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+          {workshop.name}
+        </h1>
+
+        <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
+          {profile.summary}
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <a
+            href={branchWaUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-brand-600 hover:bg-brand-700 text-white font-semibold text-xs uppercase tracking-wider transition-colors"
+          >
+            <span>Hubungi Tim {profile.cityLabel}</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a
+            href="/request-quotation/"
+            class="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-white hover:bg-slate-100 border border-slate-300 text-slate-900 font-semibold text-xs uppercase tracking-wider transition-colors"
+          >
+            <span>Ajukan RFQ Resmi</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="overflow-hidden border border-slate-200 bg-white">
+          <img
+            src={profile.heroImage}
+            alt={profile.heroImageAlt}
+            class="w-full aspect-[4/3] object-cover"
+            loading="eager"
+          />
+        </div>
+        <p class="text-[11px] font-mono text-slate-500 mt-2">
+          Basis layanan: {workshop.address} &bull; Hotline: {COMPANY_INFO.contact.phone}
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Detail Content -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-16 font-sans">
+    <!-- Capabilities + Coverage -->
+    <section class="grid grid-cols-1 lg:grid-cols-3 border-t border-l border-slate-200 bg-white">
+      <div class="p-6 sm:p-8 border-r border-b border-slate-200 lg:col-span-1">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-slate-500 block mb-2">
+          Kapabilitas Cabang
+        </span>
+        <h2 class="text-xl font-bold text-slate-900 mb-4">
+          Fasilitas &amp; Ruang Lingkup Kerja
+        </h2>
+        <ul class="space-y-2.5 text-sm text-slate-700">
+          {workshop.capabilities.map((cap) => (
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-brand-600 shrink-0" aria-hidden="true"></span>
+              <span>{cap}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="p-6 sm:p-8 border-r border-b border-slate-200 lg:col-span-1">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-slate-500 block mb-2">
+          Area Cakupan Layanan
+        </span>
+        <h2 class="text-xl font-bold text-slate-900 mb-4">
+          Koridor Operasional {profile.cityLabel}
+        </h2>
+        <div class="flex flex-wrap gap-2">
+          {profile.coverageAreas.map((area) => (
+            <span class="px-2.5 py-1 text-xs font-mono bg-slate-50 border border-slate-200 text-slate-800">
+              {area}
+            </span>
+          ))}
+        </div>
+        <p class="text-xs text-slate-500 leading-relaxed mt-5">
+          Untuk unit yang tidak dapat dimobilisasi ke workshop, tim field engineering kami melayani inspeksi dan perbaikan on-site dengan koordinasi jadwal shutdown pabrik.
+        </p>
+      </div>
+
+      <div class="p-6 sm:p-8 border-r border-b border-slate-200 lg:col-span-1">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-slate-500 block mb-2">
+          Sektor Industri
+        </span>
+        <h2 class="text-xl font-bold text-slate-900 mb-4">
+          Industri yang Dilayani
+        </h2>
+        <ul class="space-y-2 text-sm text-slate-700 mb-5">
+          {profile.targetSectors.map((sector) => (
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-slate-900 shrink-0" aria-hidden="true"></span>
+              <span>{sector}</span>
+            </li>
+          ))}
+        </ul>
+        <div class="pt-4 border-t border-slate-100 text-xs text-slate-600 space-y-1">
+          <p><strong>Email Sales:</strong> <a href={`mailto:${COMPANY_INFO.contact.salesEmail}`} class="text-brand-700 hover:underline">{COMPANY_INFO.contact.salesEmail}</a></p>
+          <p><strong>Standar Mutu:</strong> ISO 9001:2015, ISO 14001:2015, ISO 45001:2018</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industrial Context -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-4">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-slate-500 block mb-1">
+          Konteks Industri Regional
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight leading-snug">
+          Peran Workshop {profile.cityLabel} untuk Operasi Industri
+        </h2>
+        <div class="mt-5 flex flex-wrap gap-2 text-xs font-semibold">
+          <a href="/fasilitas/" class="text-brand-700 hover:underline">Lihat Fasilitas &rarr;</a>
+          <a href="/proyek/" class="text-brand-700 hover:underline">Portofolio Proyek &rarr;</a>
+          <a href="/sparepart/" class="text-brand-700 hover:underline">Katalog Sparepart &rarr;</a>
+          <a href="/tentang-kami/" class="text-brand-700 hover:underline">Profil &amp; Sertifikasi &rarr;</a>
+        </div>
+      </div>
+      <div class="lg:col-span-8 space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed">
+        {profile.industrialContext.map((para) => (
+          <p>{para}</p>
+        ))}
+      </div>
+    </section>
+
+    <!-- Typical Jobs -->
+    <section>
+      <div class="mb-6">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-slate-500 block mb-1">
+          Lingkup Pekerjaan Utama
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+          Pekerjaan yang Ditangani di {profile.cityLabel}
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 border-t border-l border-slate-200 bg-white">
+        {profile.typicalJobs.map((job) => (
+          <div class="p-6 sm:p-7 border-r border-b border-slate-200 space-y-2">
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">{job.title}</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">{job.detail}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Workflow & Preparation Checklist -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-7">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-slate-500 block mb-1">
+          Alur Operasional
+        </span>
+        <h2 class="text-2xl font-bold text-slate-900 tracking-tight mb-5">
+          Tahapan Pengerjaan &amp; Pelaporan
+        </h2>
+        <div class="border-t border-l border-slate-200 bg-white divide-y divide-slate-200">
+          {profile.workflowNotes.map((wf) => (
+            <div class="p-5 border-r border-b border-slate-200">
+              <h3 class="text-sm sm:text-base font-bold text-slate-900">{wf.stage}</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-1">{wf.detail}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div class="lg:col-span-5">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-slate-500 block mb-1">
+          Persiapan Tim Maintenance
+        </span>
+        <h2 class="text-2xl font-bold text-slate-900 tracking-tight mb-5">
+          Data untuk Mempercepat RFQ
+        </h2>
+        <div class="p-6 border border-slate-200 bg-slate-50 space-y-3">
+          {profile.intakeChecklist.map((item) => (
+            <p class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
+              <span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-brand-600 shrink-0" aria-hidden="true"></span>
+              <span>{item}</span>
+            </p>
+          ))}
+          <div class="pt-3">
+            <a
+              href="/request-quotation/"
+              class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-700 hover:text-brand-900"
+            >
+              <span>Buka Formulir Request Quotation</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Services -->
+    {relatedServices.length > 0 && (
+      <section>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-slate-500 block mb-1">
+              Layanan Teknis Terkait
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+              Solusi Engineering di Area {profile.cityLabel}
+            </h2>
+          </div>
+          <a href="/layanan/" class="text-xs font-semibold text-brand-700 hover:text-brand-900 whitespace-nowrap">
+            Lihat Semua Layanan &rarr;
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-t border-l border-slate-200 bg-white">
+          {relatedServices.map((srv) => (
+            <a
+              href={`/layanan/${srv.slug}/`}
+              class="p-6 border-r border-b border-slate-200 hover:bg-slate-50 transition-colors flex flex-col justify-between group"
+            >
+              <div>
+                <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400 block mb-2">
+                  {srv.data.categoryLabel}
+                </span>
+                <h3 class="text-base font-bold text-slate-900 group-hover:text-brand-700 transition-colors leading-snug">
+                  {srv.data.title}
+                </h3>
+                <p class="text-xs text-slate-600 mt-2 leading-relaxed line-clamp-3">
+                  {srv.data.description}
+                </p>
+              </div>
+              <span class="text-xs font-semibold text-brand-700 mt-4 inline-flex items-center gap-1">
+                <span>Detail Layanan</span>
+                <span aria-hidden="true">&rarr;</span>
+              </span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Related Technical Guides -->
+    {relatedArticles.length > 0 && (
+      <section>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-slate-500 block mb-1">
+              Panduan Teknis
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+              Referensi Engineering Relevan
+            </h2>
+          </div>
+          <a href="/artikel/" class="text-xs font-semibold text-brand-700 hover:text-brand-900 whitespace-nowrap">
+            Semua Artikel &rarr;
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 border-t border-l border-slate-200 bg-white">
+          {relatedArticles.map((art) => (
+            <a
+              href={`/artikel/${art.slug}/`}
+              class="p-6 border-r border-b border-slate-200 hover:bg-slate-50 transition-colors flex flex-col justify-between group"
+            >
+              <div>
+                <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400 block mb-2">
+                  {art.data.category}
+                </span>
+                <h3 class="text-base font-bold text-slate-900 group-hover:text-brand-700 transition-colors leading-snug">
+                  {art.data.title}
+                </h3>
+                <p class="text-xs text-slate-600 mt-2 leading-relaxed line-clamp-3">
+                  {art.data.description}
+                </p>
+              </div>
+              <span class="text-xs font-semibold text-brand-700 mt-4 inline-flex items-center gap-1">
+                <span>Baca Panduan</span>
+                <span aria-hidden="true">&rarr;</span>
+              </span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Branch FAQ -->
+    <section>
+      <div class="mb-6">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-slate-500 block mb-1">
+          Pertanyaan Umum
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+          FAQ Workshop {profile.cityLabel}
+        </h2>
+      </div>
+
+      <div class="border-t border-b border-slate-200 divide-y divide-slate-200 bg-white">
+        {profile.faqs.map((faq) => (
+          <details class="group p-5 sm:p-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-semibold text-sm sm:text-base text-slate-900">
+              <span>{faq.question}</span>
+              <span class="text-slate-400 group-open:rotate-45 transition-transform text-lg leading-none shrink-0" aria-hidden="true">+</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 max-w-4xl">
+              {faq.answer}
+            </p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- Other Workshops Directory Strip -->
+    <section>
+      <div class="mb-5">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-slate-500 block mb-1">
+          Jaringan Nasional Lainnya
+        </span>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          Cabang Workshop Mesindo Teknisia di Kota Lain
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-slate-200 bg-white">
+        {otherWorkshops.map((w) => {
+          const otherProfile = WORKSHOP_PROFILES[w.id];
+          return (
+            <a
+              href={`/lokasi-workshop/${w.id}/`}
+              class="p-4 sm:p-5 border-r border-b border-slate-200 hover:bg-slate-50 transition-colors flex items-center justify-between gap-3 group"
+            >
+              <div class="min-w-0">
+                <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400 block">
+                  {w.region}
+                </span>
+                <span class="text-sm font-semibold text-slate-900 group-hover:text-brand-700 transition-colors truncate block">
+                  {otherProfile ? `Workshop ${otherProfile.cityLabel}` : w.name}
+                </span>
+              </div>
+              <span class="text-slate-400 group-hover:text-brand-700 shrink-0" aria-hidden="true">&rarr;</span>
+            </a>
+          );
+        })}
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="p-8 sm:p-10 border border-slate-800 bg-[#090b10] text-white flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="max-w-2xl space-y-2">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-brand-400 block">
+          Inquiry by Nameplate
+        </span>
+        <h2 class="text-xl sm:text-2xl font-bold text-white leading-snug">
+          Butuh Penawaran Resmi atau Jadwal Inspeksi di Area {profile.cityLabel}?
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+          Kirimkan foto nameplate motor, generator, atau transformator Anda untuk estimasi teknis awal dari tim engineering resmi kami.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-3 shrink-0">
+        <a
+          href="/request-quotation/"
+          class="px-5 py-3 rounded-sm bg-brand-600 hover:bg-brand-500 text-white font-semibold text-xs uppercase tracking-wider transition-colors"
+        >
+          Ajukan RFQ &rarr;
+        </a>
+        <a
+          href={branchWaUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-5 py-3 rounded-sm bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-xs uppercase tracking-wider transition-colors"
+        >
+          WA {COMPANY_INFO.contact.phone}
+        </a>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
